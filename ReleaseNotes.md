@@ -1,6 +1,6 @@
 ## February 2018 (version 0.1)
 
-Welcome to the January release of 'Google Play Books TTS Reader'. You will find quite a few great features, hope you will like them:
+Welcome to the February release of 'Google Play Books TTS Reader'. You will find quite a few great features, hope you will like them:
 * ### [Quick and easy way to listen Google Play books](#Quick_and_easy_way_to_listen_books)
 * ### [Google Play Books Reader Popup window](#Reader_Popup_window)
 * ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
