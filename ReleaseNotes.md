@@ -1,11 +1,11 @@
 ## February 2018 (version 0.1)
 
 Welcome to the February release of 'Google Play Books TTS Reader'. You will find quite a few great features, hope you will like them:
-* ### [Quick and easy way to listen Google Play books](#Quick_and_easy_way_to_listen_books)
+* ### [Quick and easy way to listen to Google Play books](#Quick_and_easy_way_to_listen_books)
 * ### [Google Play Books Reader Popup window](#Reader_Popup_window)
 * ### [Keyboard shortcuts integration](#Keyboard_shortcuts_integration)
 
-### <a name="Quick_and_easy_way_to_listen_books">Quick and easy way to listen Google Play books</a>
+### <a name="Quick_and_easy_way_to_listen_books">Quick and easy way to listen to Google Play books</a>
 1. Open Google Play Books Library (https://play.google.com/books) in your Chrome browser
 1. Select the book you want to read
 1. When your e-book is loaded, 'Google Play Books TTS Reader' shows a tools box on the left side of page
